@@ -1,0 +1,23 @@
+{
+  "id": 1745088795,
+  "name": "xd",
+  "address": "sdf, дом sdf, г. sd, sdf",
+  "email": "teach.digoxin-0n@icloud.com",
+  "cart": [
+    {
+      "id": 84,
+      "title": "Мужская футболка Gigabyte Aorus",
+      "price": 2100,
+      "size": "XS",
+      "quantity": 3
+    },
+    {
+      "id": 85,
+      "title": "Мужская рубашка в клетку",
+      "price": 2900,
+      "size": "XS",
+      "quantity": 1
+    }
+  ],
+  "time": "2025-04-19T23:53:15.151965"
+}
